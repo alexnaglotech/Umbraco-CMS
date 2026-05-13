@@ -58,7 +58,7 @@ export class UmbBackofficeMainElement extends UmbLitElement {
 							api.manifest = manifest;
 						}
 					}
-
+					console.log('[DEBUG] Setting active section alias', manifest.alias);
 					this.#backofficeContext?.setActiveSectionAlias(manifest.alias);
 				},
 			};
